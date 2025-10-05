@@ -17,7 +17,7 @@ for ($i=1; $i -le 10; $i++){
     $Result+=$IterationResult                           # add the iteration result to overall result
 }
 
-***test***
+** test **
 
 Host       NewHostID Error
 ----       --------- -----
