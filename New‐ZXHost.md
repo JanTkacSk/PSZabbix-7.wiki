@@ -35,8 +35,4 @@ zbx_test_4 18657
 zbx_test_5 18658
 
 ```
-
-``
-
-test
-``
+`test`
