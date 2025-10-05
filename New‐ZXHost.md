@@ -1,4 +1,4 @@
-## Crate multiple test hosts
+## Create multiple test hosts
 
 ```powershell
 
