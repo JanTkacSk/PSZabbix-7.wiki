@@ -1,5 +1,4 @@
 ## Create multiple test hosts
-
 ```powershell
 
 $ZXHost = Get-ZXHost -Name "zbx_test"                           # get teplate host
@@ -24,7 +23,6 @@ for ($i=1; $i -le 10; $i++){
 
 ```
 ### Output
-
 ```powershell
 
 # NewHostID value means the host was successfully created
