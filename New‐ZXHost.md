@@ -1,4 +1,4 @@
-## Create multiple test hosts
+# Create multiple test hosts
 ```powershell
 
 $ZXHost = Get-ZXHost -Name "zbx_test"                           # get teplate host
