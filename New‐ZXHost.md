@@ -1,5 +1,10 @@
 ## Crate multiple test hosts
+
 ```powershell
+
+$ZXHost = Get-ZXHost -Name "zbx_test"                           # get teplate host
+$HostTemplate = Copy-ZXHostProperties -HostID $ZXHost.hostid    # copy editable properties of the template host
+
 $Result = @()                                           # initiate $Result variable
 for ($i=1; $i -le 10; $i++){
     $Name = "zbx_test_$i"                               # new host name variable
