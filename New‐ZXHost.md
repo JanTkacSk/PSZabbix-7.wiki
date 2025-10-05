@@ -1,4 +1,5 @@
-# Create multiple test hosts
+# Examples
+## Create multiple test hosts
 ```powershell
 
 $ZXHost = Get-ZXHost -Name "zbx_test"                           # get template host
