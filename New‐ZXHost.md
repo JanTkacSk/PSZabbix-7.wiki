@@ -5,7 +5,7 @@ $ZXHost = Get-ZXHost -Name "zbx_test"                           # get teplate ho
 $HostTemplate = Copy-ZXHostProperties -HostID $ZXHost.hostid    # copy editable properties of the template host
 
 $Result = @()                                           # initiate $Result variable
-for ($i=1; $i -le 10; $i++){
+for ($i=1; $i -le 5; $i++){
     $Name = "zbx_test_$i"                               # new host name variable
     $HostTemplate.host = $Name                          # change host name in the template
     $HostTemplate.name = $Name                          # change visible name in the template
