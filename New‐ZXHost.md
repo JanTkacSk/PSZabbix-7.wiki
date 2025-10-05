@@ -17,6 +17,8 @@ for ($i=1; $i -le 10; $i++){
     $Result+=$IterationResult                           # add the iteration result to overall result
 }
 
+# NewHostID value means the host was successfully created
+
 Host       NewHostID Error
 ----       --------- -----
 zbx_test_1 18654
