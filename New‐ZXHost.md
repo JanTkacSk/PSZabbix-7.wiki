@@ -24,7 +24,7 @@ for ($i=1; $i -le 5; $i++){
 
 
 **OUTPUT**<br>
-***NewHostID value means the host was successfully created***
+_NewHostID value means the host was successfully created_
 ```powershell
 
 Host       NewHostID Error
