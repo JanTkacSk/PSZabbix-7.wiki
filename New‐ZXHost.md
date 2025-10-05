@@ -1,6 +1,5 @@
 # Create multiple test hosts
 ```powershell
-test
 
 $ZXHost = Get-ZXHost -Name "zbx_test"                           # get template host
 $HostTemplate = Copy-ZXHostProperties -HostID $ZXHost.hostid    # copy editable properties of the template host
