@@ -23,10 +23,11 @@ for ($i=1; $i -le 10; $i++){
 }
 
 ```
+### Output
 
 ```powershell
 
-### NewHostID value means the host was successfully created
+# NewHostID value means the host was successfully created
 
 Host       NewHostID Error
 ----       --------- -----
