@@ -23,8 +23,8 @@ for ($i=1; $i -le 5; $i++){
 ```
 
 
-"And here's to you, <span style="background-color:green">Mrs. Robinson</span>, Jesus loves you more than you will know."
-_NewHostID value means the host was successfully created_
+"Output"
+_new hostid value means the host was successfully created_
 ```powershell
 
 Host       NewHostID Error
