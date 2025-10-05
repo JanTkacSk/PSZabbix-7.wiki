@@ -21,11 +21,10 @@ for ($i=1; $i -le 5; $i++){
 }
 
 ```
-``Ouput``
+
 
 NewHostID value means the host was successfully created
-***
-
+`Ouput`
 ```powershell
 
 Host       NewHostID Error
