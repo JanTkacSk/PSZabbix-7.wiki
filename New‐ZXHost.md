@@ -1,6 +1,4 @@
 ## Crate multiple test hosts
-
-**Start new session and save the URL/token pair (prompt for password and url, token is saved in encrypted form on a disk)**
 ```powershell
 $Result = @()                                           # initiate $Result variable
 for ($i=1; $i -le 10; $i++){
