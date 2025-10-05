@@ -1,4 +1,3 @@
-# Syntax
 # Examples
 ## Create multiple test hosts
 ```powershell
@@ -38,3 +37,5 @@ zbx_test_4 18657
 zbx_test_5 18658
 
 ```
+
+# Parameters
