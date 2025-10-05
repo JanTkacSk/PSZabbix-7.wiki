@@ -21,7 +21,7 @@ for ($i=1; $i -le 5; $i++){
 }
 
 ```
-### Output
+`Ouput`
 NewHostID value means the host was successfully created
 
 ```powershell
@@ -35,4 +35,3 @@ zbx_test_4 18657
 zbx_test_5 18658
 
 ```
-`test`
