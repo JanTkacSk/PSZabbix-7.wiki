@@ -17,7 +17,6 @@ for ($i=1; $i -le 5; $i++){
         "NewHostID" = if ($ZbxHost.hostids){$ZbxHost.hostids};
         "Error" = if ($ZbxHost.error){$ZbxHost.error}
     })
-    #$IterationResult                                   # display the iteration result
     $Result+=$IterationResult                           # add the iteration result to overall result
 }
 
