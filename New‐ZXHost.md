@@ -23,7 +23,7 @@ for ($i=1; $i -le 5; $i++){
 ```
 
 
-<span style="color:blue">Output *blue* text</span>.
+<span style="color:blue">Output *blue* text</span>
 _NewHostID value means the host was successfully created_
 ```powershell
 
