@@ -2,7 +2,7 @@
 ## Example 1: Create multiple test hosts
 ```powershell
 
-$ZXHost = Get-ZXHost -Name "zbx_test"                           # get template host
+$ZXHost = Get-ZXHost -Name "zbx_test"                           # get teplate host
 $HostTemplate = Copy-ZXHostProperties -HostID $ZXHost.hostid    # copy editable properties of the template host
 
 $Result = @()                                           # initiate $Result variable
@@ -10,14 +10,15 @@ for ($i=1; $i -le 5; $i++){
     $Name = "zbx_test_$i"                               # new host name variable
     $HostTemplate.host = $Name                          # change host name in the template
     $HostTemplate.name = $Name                          # change visible name in the template
-    $HostTemplate.interfaces[0].ip = "192.168.0.$i"     # change interface ip in the template
-    $HostTemplate.status = "1"                          # change host status in the template, 1 - disabled
+    $HostTemplate.interfaces[0].dns = $Name             # change interface dns in the template
+    $HostTemplate.interfaces[0].useip = "0"             # change ip/dns usage in the template
     $ZbxHost = New-ZXHost -Properties $HostTemplate     # create the new host
     ($IterationResult = [PSCustomObject]@{              # save iteration result in a variable, display it by wrapping it in ()
         "Host"= $Name; 
         "NewHostID" = if ($ZbxHost.hostids){$ZbxHost.hostids};
         "Error" = if ($ZbxHost.error){$ZbxHost.error}
     })
+    #$IterationResult                                   # display the iteration result
     $Result+=$IterationResult                           # add the iteration result to overall result
 }
 
