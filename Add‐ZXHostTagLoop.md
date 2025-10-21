@@ -1,3 +1,7 @@
+# Examples
+## Example 1: Add a tag to a list of hosts
+```powershell
+
 ```Powershell
 $List = (Get-Content C:\Temp\TestHostList.xlsx).trim()
 Add-ZXHostTagLoop -HostName $List -TagName "test" -TagValue "test3"
