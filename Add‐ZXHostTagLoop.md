@@ -2,3 +2,19 @@
 $List = (Get-Content C:\Temp\TestHostList.xlsx).trim()
 Add-ZXHostTagLoop -HostName $List -TagName "test" -TagValue "test3"
 ```  
+
+### Output
+
+```Powershell
+
+Index ZXHost     ResultData
+----- ------     ----------
+    0 zbx_test   {18659}
+    1 zbx_test_1 {19282}
+    2 zbx_test_2 {19283}
+    3 zbx_test_3 {19284}
+    4 zbx_test_4 {19285}
+    5 zbx_test_5 {19286}
+Output json object is written in C:\Users\jan.tkac\Documents\Add-ZXHostTagLoop.20251021134257.json
+Transcript stopped, output file is C:\Users\jan.tkac\Documents\Add-ZXHostTagLoop.Transcript.20251021134257.txt
+```
