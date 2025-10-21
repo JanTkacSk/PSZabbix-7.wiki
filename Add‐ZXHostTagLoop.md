@@ -2,8 +2,8 @@
 ## Example 1: Add a tag to a list of hosts
 ```powershell
 
-$List = Get-Content C:\Temp\TestHostList.txt | ForEach-Object {$_.Trim()}
-Add-ZXHostTagLoop -HostName $List -TagName "test" -TagValue "test3"
+$List = Get-Content C:\Temp\TestHostList.txt | ForEach-Object {$_.Trim()} # get a list of hosts, trim the whitespaces
+Add-ZXHostTagLoop -HostName $List -TagName "test" -TagValue "test3"       # add the same tag to each host
 ```  
 
 **Output**
