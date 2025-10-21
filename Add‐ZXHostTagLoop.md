@@ -2,7 +2,7 @@
 ## Example 1: Add a tag to a list of hosts
 ```powershell
 
-$List = (Get-Content C:\Temp\TestHostList.xlsx).trim()
+$List = (Get-Content C:\Temp\TestHostList.txt).trim()
 Add-ZXHostTagLoop -HostName $List -TagName "test" -TagValue "test3"
 ```  
 
