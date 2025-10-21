@@ -9,6 +9,7 @@ Add-ZXHostTagLoop -HostName $List -TagName "test" -TagValue "test3"
 **Output**
 
 ```Powershell
+Transcript started, output file is C:\Users\jan.tkac\Documents\Add-ZXHostTagLoop.Transcript.20251021134257.txt
 
 Index ZXHost     ResultData
 ----- ------     ----------
