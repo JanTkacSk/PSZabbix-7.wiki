@@ -3,7 +3,7 @@
 ```powershell
 
 $List = Get-Content C:\Temp\TestHostList.txt | ForEach-Object {$_.Trim()}    # get a list of hosts, trim the whitespaces
-Remove-ZXHostTagLoop -HostName $List -TagName "test" -TagValue "test3"       # Remove a tag from a list of hosts regardless of the tag value
+Remove-ZXHostTagLoop -HostName $List -TagName "test" -Force                  # Remove a tag from a list of hosts regardless of the tag value
 ```  
 
 **Output**
