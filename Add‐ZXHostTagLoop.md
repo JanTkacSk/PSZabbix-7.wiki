@@ -11,6 +11,7 @@ Add-ZXHostTagLoop -HostName $List -TagName "test" -TagValue "test3"          # a
 ```Powershell
 Transcript started, output file is C:\Users\jan.tkac\Documents\Add-ZXHostTagLoop.Transcript.20251021134257.txt
 
+Output json object is written in C:\Users\jan.tkac\Documents\Add-ZXHostTagLoop.20251021134257.json
 Index ZXHost     ResultData
 ----- ------     ----------
     0 zbx_test   {18659}
@@ -19,6 +20,6 @@ Index ZXHost     ResultData
     3 zbx_test_3 {19284}
     4 zbx_test_4 {19285}
     5 zbx_test_5 {19286}
-Output json object is written in C:\Users\jan.tkac\Documents\Add-ZXHostTagLoop.20251021134257.json
+
 Transcript stopped, output file is C:\Users\jan.tkac\Documents\Add-ZXHostTagLoop.Transcript.20251021134257.txt
 ```
