@@ -9,14 +9,15 @@ Remove-ZXHostTagLoop -HostName $List -TagName "test" -TagValue "test3"       # R
 **Output**
 
 ```Powershell
-Transcript started, output file is C:\Users\jan.tkac\Documents\Remove-ZXHostTagLoop.Transcript.20251021134257.txt
+Transcript started, output file is C:\Users\jan.tkac\Documents\Remove-ZXHostTagLoop.Transcript.20251030135247.txt
 
+Output json object is written in C:\Users\jan.tkac\Documents\Remove-ZXHostTagLoop.20251030135247.json
 Index ZXHost       ResultData    
 ----- ------       ----------    
     0 test1        Host not found
     1 test2        Host not found
     2 test3,       Host not found
-    3 zbx_test_1   {512092}
-Output json object is written in C:\Users\jan.tkac\Documents\Remove-ZXHostTagLoop.20251021134257.json
-Transcript stopped, output file is C:\Users\jan.tkac\Documents\Remove-ZXHostTagLoop.Transcript.20251021134257.txt
+    3 jtkac_test_1 {512092}      
+Transcript stopped, output file is C:\Users\jan.tkac\Documents\Remove-ZXHostTagLoop.Transcript.20251030135247.txt
+
 ```
